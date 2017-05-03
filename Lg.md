@@ -1,0 +1,1 @@
+According to the source, a smaller version of the Korean flagship is designed for young users, who do not like phones with large displays. About the hardware innovations, and about the release date, nothing is known, but LG is going to seriously decrease the cost of the device. Reported possible and complete the change of name.
